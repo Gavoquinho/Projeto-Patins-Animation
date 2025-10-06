@@ -20,7 +20,7 @@
     --highlights: #000000;
     --background: #FAFAFA;
 
-    --ff-base: 'Montserrat', sans-serif;
+    --ff-base: "Montserrat", sans-serif;
 
     --text-sm: 0.875rem;
     --text-base: 1rem;
@@ -29,7 +29,8 @@
 }
 
 html, button {
-    font: 500px 1rem/1.5 var(--ff-base);
+    font: 500px 1rem/1.5;
+    font-family: 'Montserrat', sans-serif;
 }
 
 h1, h2 {
